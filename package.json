@@ -1,0 +1,47 @@
+{
+  "name": "protron",
+  "version": "1.0.0",
+  "description": "Protron - GUI for Proton web app",
+  "homepage": "https://github.com/sysgerm/protron",
+  "license": "ISC",
+  "author": {
+    "name": "sysgerm"
+  },
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^38.2.1",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "me.proton.sys",
+    "productName": "Protron",
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "directories": {
+      "buildResources": "assets"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "assets/icons/",
+      "category": "Network",
+      "maintainer": "sysgerm"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "icon": "assets/icon.ico"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Protron
+Comment=GUI for Proton web app
+Exec=protron
+Icon=protron
+Terminal=false
+Categories=Network;WebBrowser;
+StartupWMClass=protron
+StartupNotify=true
+MimeType=x-scheme-handler/http;x-scheme-handler/https;
